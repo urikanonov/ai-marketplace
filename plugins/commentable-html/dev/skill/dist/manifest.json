@@ -2,7 +2,7 @@
   "files": {
     "commentable-html.assets.js": {
       "bytes": 989197,
-      "sha256": "ca083664632e18c55cb369221b44a28aed38d6cac59f75c807dddfc4457a2209"
+      "sha256": "bfa39b1b2352da12359b241d256ac38abe9553ebcb0c61f5199c19d7899a59aa"
     },
     "commentable-html.css": {
       "bytes": 159623,
@@ -10,8 +10,8 @@
     },
     "commentable-html.js": {
       "bytes": 785295,
-      "sha256": "7b8c62459122d2666b1cecabf6c433b05ce5316cc2e7f91257c3ab66cfe9e8db"
+      "sha256": "b36345cec60e0327dd1b321c8320e88b6effb212e18bb3eddf700e14f9c443d0"
     }
   },
-  "version": "1.863.2"
+  "version": "1.863.3"
 }

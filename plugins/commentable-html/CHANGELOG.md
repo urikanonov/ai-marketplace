@@ -4,6 +4,13 @@ All notable changes to the `commentable-html` plugin are documented here. The fo
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.863.3] - 2027-01-01
+
+### Changed
+
+- Update Mermaid to 12.4.1 and refresh the vendored Offline export bundle, pinned
+  CDN references, third-party notices, fixtures, and generated examples.
+
 ## [1.863.2] - 2026-11-24
 
 ### Added
